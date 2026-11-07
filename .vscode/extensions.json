@@ -6,6 +6,7 @@
     "davidanson.vscode-markdownlint",
     "oven.bun-vscode",
     "oxc.oxc-vscode",
+    "redhat.vscode-yaml",
     "typescriptteam.native-preview",
     "usernamehw.errorlens",
     "usernamehw.remove-empty-lines"

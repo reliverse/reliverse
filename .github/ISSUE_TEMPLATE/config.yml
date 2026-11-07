@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/reliverse/reliverse/security/policy
+    about: Do not disclose vulnerabilities, credentials, or private operational data in public issues.
+  - name: Support and usage questions
+    url: https://github.com/reliverse/reliverse/blob/main/SUPPORT.md
+    about: Check the available support channels before opening a bug report.

@@ -7,6 +7,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   source-inspection:
     runs-on: ubuntu-latest
@@ -17,10 +21,10 @@ jobs:
           persist-credentials: false
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: "1.4.4"
+          bun-version-file: package.json
       - name: Verify the repository Bun pin
         run: bun --no-env-file -e 'if ("bun@" + Bun.version !== (await Bun.file("package.json").json()).packageManager) process.exit(1)'
       - name: Inspect this checkout without installing dependencies
         run: bun --no-install --no-env-file examples/gr/inspect.ts .
       - name: Check read-only behavior without installing dependencies
-        run: bun --no-install --no-env-file test examples/gr/inspect.test.ts
+        run: bun --no-install --no-env-file test ./examples/gr/inspect.test.ts

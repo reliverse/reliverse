@@ -13,7 +13,6 @@
   "files.eol": "\n",
   "files.autoSave": "afterDelay",
   "json.schemaDownload.enable": true,
-  "typescript.experimental.useTsgo": true,
   "typescript.preferences.autoImportSpecifierExcludeRegexes": ["^(node:)?os$"],
   "markdownlint.config": {
     "MD031": false,
@@ -37,12 +36,14 @@
     "**/worker-configuration.d.ts": true
   },
   "files.watcherExclude": {
+    "**/.private/**": true,
     "**/routeTree.gen.ts": true,
     "**/.tanstack/**/*": true,
     "**/.output/**/*": true,
     "**/worker-configuration.d.ts": true
   },
   "search.exclude": {
+    "**/.private/**": true,
     "**/routeTree.gen.ts": true,
     "**/.tanstack/**/*": true,
     "**/.output/**/*": true,
